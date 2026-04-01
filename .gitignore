@@ -1,0 +1,7 @@
+# Folders enviroment
+.env/
+
+# Folders node
+node_modules/
+
+temp/
